@@ -31,3 +31,6 @@ monetization/
 
 # Agent worktrees remain local.
 .worktrees/
+
+# graphify output
+graphify-out/
